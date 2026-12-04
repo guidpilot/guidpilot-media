@@ -36,7 +36,7 @@ Sujets :
   - Même contenu, réécrit pour la guidance (consultations à distance, guidances écrites et vocales, page publique avec avis). Jamais une copie du texte thérapeutes.
 - [ ] **[thérapeutes · conseil] Cartes cadeaux pour thérapeute : comment proposer une séance de Reiki ou de sophrologie à offrir à Noël** (prévu mardi 01/12)
   - Conseil utile même sans GuidPilot : quelle prestation proposer en cadeau, durée de validité à écrire, comment l'annoncer à ses clientes, message prêt à copier. Puis les cartes cadeaux dans GuidPilot (vérifier d'abord sur le compte de démonstration ce que voit la cliente ; ne montrer que ce qui existe).
-- [ ] **[guidance · conseil] Carte cadeau voyance et tarot : comment proposer une guidance à offrir à Noël** (prévu vendredi 04/12)
+- [x] **[guidance · conseil] Carte cadeau voyance et tarot : comment proposer une guidance à offrir à Noël** (prévu vendredi 04/12) — traité le 2026-12-04 (`youtube/2026-12-04_carte-cadeau-voyance-tarot-guidance-noel.mp4`, `gen_carte_cadeau_guidance.py`, `miniature_carte_cadeau_guidance.py`, musique `noel_doux` ; fonction vérifiée en base : `gift_card_settings`, `client_credits`)
   - Version guidance, texte réécrit. Aucune promesse de prédiction.
 - [ ] **[thérapeutes · présentation] Créer sa page de thérapeute et son lien de réservation en 10 minutes** (prévu mardi 08/12)
   - Le plan en 3 étapes : créer son compte, ajouter ses prestations, partager son lien. Démo écran pur, étape par étape. Idéal pour « démarrer janvier équipée ».
