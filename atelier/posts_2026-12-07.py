@@ -5,7 +5,7 @@ Les démos du mardi et du samedi partent en Short YouTube + Reel Facebook seulem
 Usage : python3 posts_2026-12-07.py <SHA>  → build/posts_2026-12-07.json (liste de {date, info})."""
 import json, sys, pathlib, importlib.util
 SHA = sys.argv[1] if len(sys.argv) > 1 else "SHA"
-CDN = f"https://cdn.jsdelivr.net/gh/guidpilot/guidpilot-media@{SHA}/"
+CDN = f"https://raw.githubusercontent.com/guidpilot/guidpilot-media/{SHA}/"  # 06/12 : jsDelivr refusé par Metricool pour 3 vidéos, URL raw utilisée partout
 RAW = f"https://raw.githubusercontent.com/guidpilot/guidpilot-media/{SHA}/"
 W = "2026-12-07_au_13/"
 TZ = "Europe/Paris"
