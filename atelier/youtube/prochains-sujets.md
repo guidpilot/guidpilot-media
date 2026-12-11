@@ -42,6 +42,7 @@ Sujets :
   - Le plan en 3 étapes : créer son compte, ajouter ses prestations, partager son lien. Démo écran pur, étape par étape. Idéal pour « démarrer janvier équipée ».
 - [ ] **[guidance · présentation] Créer sa page de tarologue ou de voyante avec réservation et paiement en ligne** (prévu vendredi 11/12)
   - Même plan en 3 étapes, version guidance (une prestation par format : visio, guidance écrite, guidance vocale).
+  - 11/12/2026 : script, générateur (`gen_page_guidance.py`, `page_guidance_paras.py`) et miniature prêts ; **voix off bloquée** (ElevenLabs : paiement de l'abonnement échoué, erreur 401 `payment_issue`), vidéo non rendue ni programmée. Dès que la voix passe : générer `voix/2026-12-11_yt-page-guidance.mp3` avec le texte de `page_guidance_paras.py`, puis `python3 gen_page_guidance.py <voix.wav>`.
 - [ ] **[thérapeutes · offre de Noël] Thérapeute : préparer votre cabinet pour janvier (agenda, tarifs, factures)** (prévu mardi 15/12)
   - Conseil « bilan et rentrée de janvier » (3 choses à mettre en place avant le 1er janvier), l'offre en fin de vidéo, angle « le cadeau que vous vous faites ».
 - [ ] **[guidance · offre de Noël] Tarologue, voyante : préparer votre activité pour janvier** (prévu vendredi 18/12)
