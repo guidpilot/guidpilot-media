@@ -34,7 +34,7 @@ g.C = {
                   "Vous faites comment pour vos rendez-vous et vos factures ?",
                   "Autour de vous, des praticiens et des thérapeutes cherchent encore la réponse."),
   s19.shot(3, T, "Votre quotidien", "Vous connaissez l'outil [de l'intérieur]",
-           "Rendez-vous, clients, guidances : vous savez ce qui vous fait gagner du temps.",
+           "Rendez-vous, clients, guidances : vous savez ce qui vous simplifie les journées.",
            K / "dash_np.png", 1270, (840, 580, 1240, 1000), maxh=640),
   s19.check(4, T, "Vous pouvez en parler [concrètement]",
             "Réservation et paiement en ligne, rappels par e-mail, espace client, guidances écrites et vocales : vous l'avez vu fonctionner avec vos propres clients."),
