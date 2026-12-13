@@ -20,6 +20,8 @@ Règles de ce programme (elles priment sur « 2 conseils pour 1 tuto/promo » et
    - interdits inchangés : jamais 49 € ni 69 €, ne jamais laisser entendre que le 29 €/mois augmentera, aucun superlatif, aucun chiffre inventé (pas de « déjà X praticiennes »), aucune personne représentée, pas de « places limitées ».
 5. **À partir du 01/01/2027** : plus aucune mention de l'offre de Noël ; retour à « 14 jours gratuits, sans carte bancaire » et aux règles habituelles.
 
+> ⚠️ **SEMAINE DU 14 AU 20/12/2026 : les vidéos longues du mardi 15/12 et du vendredi 18/12 sont DÉJÀ produites et programmées à 18h30 dans Metricool** (demande de Normane du 13/12 au soir). La tâche du mardi 15 et celle du vendredi 18 ne doivent RIEN produire ni programmer : vérifier dans Metricool que la vidéo est toujours « Pending », puis s'arrêter. Les sujets « préparer janvier » passent aux mardi 22/12 et vendredi 25/12, les « derniers jours » au mardi 29/12.
+
 Sujets :
 
 - [x] **[thérapeutes · présentation] Logiciel pour thérapeute : comment gagner du temps sur vos rendez-vous, paiements et factures** (prévu mardi 17/11) — traité le 2026-11-17 (`youtube/2026-11-17_logiciel-therapeute-gagner-du-temps.mp4`, `gen_gagner_temps_therapeutes.py`, `miniature_gagner_temps.py`, musique `pilote`)
@@ -38,9 +40,9 @@ Sujets :
   - Conseil utile même sans GuidPilot : quelle prestation proposer en cadeau, durée de validité à écrire, comment l'annoncer à ses clientes, message prêt à copier. Puis les cartes cadeaux dans GuidPilot (vérifier d'abord sur le compte de démonstration ce que voit la cliente ; ne montrer que ce qui existe).
 - [x] **[guidance · conseil] Carte cadeau voyance et tarot : comment proposer une guidance à offrir à Noël** (prévu vendredi 04/12) — traité le 2026-12-04 (`youtube/2026-12-04_carte-cadeau-voyance-tarot-guidance-noel.mp4`, `gen_carte_cadeau_guidance.py`, `miniature_carte_cadeau_guidance.py`, musique `noel_doux` ; fonction vérifiée en base : `gift_card_settings`, `client_credits`)
   - Version guidance, texte réécrit. Aucune promesse de prédiction.
-- [ ] **[thérapeutes · présentation] Créer sa page de thérapeute et son lien de réservation en 10 minutes** (prévu mardi 08/12)
+- [x] **[thérapeutes · présentation] Créer sa page de thérapeute et son lien de réservation en 10 minutes** (prévu mardi 08/12) — traité le 2026-12-13 pour le **mardi 15/12** (`youtube/2026-12-15_creer-page-therapeute-lien-reservation.mp4`, `gen_page_therapeutes.py` = variante de `gen_page_guidance.py`, `page_therapeutes_paras.py`, `miniature_page_therapeutes.py`, musique `pilote`), programmé à 18h30
   - Le plan en 3 étapes : créer son compte, ajouter ses prestations, partager son lien. Démo écran pur, étape par étape. Idéal pour « démarrer janvier équipée ».
-- [ ] **[guidance · présentation] Créer sa page de tarologue ou de voyante avec réservation et paiement en ligne** (prévu vendredi 11/12)
+- [x] **[guidance · présentation] Créer sa page de tarologue ou de voyante avec réservation et paiement en ligne** (prévu vendredi 11/12) — traité le 2026-12-13 pour le **vendredi 18/12** (`youtube/2026-12-18_creer-page-tarologue-voyante-reservation-paiement.mp4`, voix `voix/2026-12-18_yt-page-guidance.mp3`, musique `cocon`), programmé à 18h30
   - Même plan en 3 étapes, version guidance (une prestation par format : visio, guidance écrite, guidance vocale).
   - 11/12/2026 : script, générateur (`gen_page_guidance.py`, `page_guidance_paras.py`) et miniature prêts ; **voix off bloquée** (ElevenLabs : paiement de l'abonnement échoué, erreur 401 `payment_issue`), vidéo non rendue ni programmée. Dès que la voix passe : générer `voix/2026-12-11_yt-page-guidance.mp3` avec le texte de `page_guidance_paras.py`, puis `python3 gen_page_guidance.py <voix.wav>`.
 - [ ] **[thérapeutes · offre de Noël] Thérapeute : préparer votre cabinet pour janvier (agenda, tarifs, factures)** (prévu mardi 15/12)
