@@ -1,0 +1,14 @@
+# TikTok · lot du 21 au 27/12/2026
+- 2026-12-21 10:00 · `21-10h_regler-en-trois-fois.mp4` · Praticien : « Je peux vous régler en trois fois ? » Décidez votre règle avant qu'on vous la demande. #pourtoi #praticien
+- 2026-12-21 18:00 · `21-18h_conditions-lues-avant-de-regler.mp4` · Comment gagner du temps avec GuidPilot : vos conditions d'annulation lues et acceptées avant le règlement. #pourtoi #praticien
+- 2026-12-22 10:00 · `22-10h_facture-au-nom-de-mon-entreprise.mp4` · Praticien : « La facture, au nom de mon entreprise ? » Deux vérifications avant de dire oui. #pourtoi #praticien
+- 2026-12-22 18:00 · `22-18h_elle-revient-apres-huit-mois.mp4` · Comment gagner du temps avec GuidPilot : l'historique de chaque cliente, retrouvé avant qu'elle arrive. #pourtoi #praticien
+- 2026-12-23 10:00 · `23-10h_malade-mais-je-viens.mp4` · Praticien : « Je suis malade, mais je viens quand même. » Votre réponse se décide avant l'hiver. #pourtoi #praticien
+- 2026-12-23 18:00 · `23-18h_carte-paypal-ou-sur-place.mp4` · Comment gagner du temps avec GuidPilot : trois façons de régler, et tout est noté dans le rendez-vous. #pourtoi #praticien
+- 2026-12-24 10:00 · `24-10h_la-seance-jamais-reservee.mp4` · Praticien : une de vos séances n'a jamais été réservée cette année. La renommer, la raccourcir ou la retirer ? #pourtoi #praticien
+- 2026-12-24 18:00 · `24-18h_elle-reprend-rendez-vous-seule.mp4` · Comment gagner du temps avec GuidPilot : votre cliente reprend rendez-vous depuis son espace, sans vous écrire. #pourtoi #praticien
+- 2026-12-25 10:00 · `25-10h_joyeuses-fetes.mp4` · Praticien : aujourd'hui, pas de conseil. Joyeuses fêtes à vous, qui prenez soin des autres toute l'année. 🎄 #pourtoi #praticien
+- 2026-12-26 10:00 · `26-10h_combien-de-seances.mp4` · Praticien : « Il me faudra combien de séances ? » Ne donnez pas un chiffre : proposez un point d'étape. #pourtoi #praticien
+- 2026-12-26 18:00 · `26-18h_prestation-ecrite-sans-rendez-vous.mp4` · Comment gagner du temps avec GuidPilot : une prestation écrite, commandée et réglée en ligne, sans rendez-vous. #pourtoi #praticien
+- 2026-12-27 10:00 · `27-10h_recevoir-chez-soi.mp4` · Praticien : vous recevez chez vous ? Trois limites pour que le cabinet reste le cabinet. #pourtoi #praticien
+- 2026-12-27 18:00 · `27-18h_vos-notes-avant-lundi.mp4` · Comment gagner du temps avec GuidPilot : vos notes privées, relues en deux minutes avant la séance. #pourtoi #praticien
