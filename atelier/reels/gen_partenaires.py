@@ -54,6 +54,23 @@ SPECS = {
   {"k": "save", "kw": "PARTENAIRE", "q": "et recevez le lien pour candidater",
    "say": "Pour recevoir le lien de candidature, commentez partenaire."},
 ]},
+# ---------- Relance du 29/12/2026 : créateurs de contenu bien-être (tâche du samedi 26/12) ----------
+"partenaires-createurs-contenu": {"slug": "partenaires-createurs-contenu", "music": "aube", "scenes": [
+  {"k": "hook2", "title": "Vos abonnées sont <span>praticiennes</span>&nbsp;?", "sub": "Vous créez du contenu bien-être", "subt": 0.3, "size": 112,
+   "say": "Vous créez du contenu bien-être, et vos abonnées sont praticiennes ?"},
+  {"k": "x", "tag": "DANS VOS COMMENTAIRES", "title": "Une question <span>revient</span>", "top": 300, "extop": 680,
+   "ex": ("chat", [("in", "Vous gérez comment vos rendez-vous&nbsp;?"), ("in", "Et vos factures&nbsp;?")], 0.8), "ext": 0.5,
+   "say": "Dans vos commentaires, une question revient : comment gérer les rendez-vous et les factures ?"},
+  {"k": "shot", "tag": "GUIDPILOT", "title": "Conçu pour la guidance <span>et les thérapeutes</span>", "img": "page_np.png", "W": 1100, "box": (310, 90, 960, 590), "size": 68,
+   "say": "GuidPilot est un outil conçu pour les praticiens en guidance et les thérapeutes."},
+  {"k": "x", "tag": "AU MÊME ENDROIT", "title": "Ce qu'elles <span>y trouvent</span>", "top": 300, "extop": 660,
+   "ex": ("list", ["Réservation et paiement en ligne", "Guidances écrites et vocales", "Rappels par e-mail"], "auto"), "ext": 0.4,
+   "say": "Réservation et paiement en ligne, guidances écrites et vocales, rappels par e-mail."},
+  {"k": "hook2", "title": "Devenez <span>partenaire</span>", "sub": "et parlez-en à votre audience", "subt": 0.7, "size": 120,
+   "say": "Devenez partenaire, et parlez-en à votre audience."},
+  {"k": "save", "kw": "PARTENAIRE", "q": "et recevez le lien pour candidater",
+   "say": "Ça vous intéresse ? Commentez partenaire."},
+]},
 }
 
 if __name__ == "__main__":
