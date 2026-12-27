@@ -90,7 +90,7 @@ b.STO = {
  "jeu-31_1600_noel-dernier-jour": offre("no1", "[Dernier jour.] Jusqu’à minuit.", "1 an de GuidPilot pour 99 €, payé une fois, aucun prélèvement automatique. Demain, l’offre n’existe plus.", 171, 120),
  "jeu-31_2000_teaser-agenda-plein": teaser("no2", "post", "Agenda plein. [Elle veut une place cette semaine.]", "Trois réponses prêtes à copier.", 172),
  # vendredi 01 — guidance (plus d'offre)
- "ven-01_1230_bonne-annee": st2("no3", f'<div class="nk">1er janvier</div><h1 style="font-size:150px">{mk("[Bonne année] 2027 ✨")}</h1><p>Des séances qui vous ressemblent, et du temps pour vous. De la part de GuidPilot.</p>'),
+ "ven-01_1230_bonne-annee": st2("no3", f'<div class="nk">1er janvier</div><h1 style="font-size:150px">{mk("[Bonne année] 2027 ✨")}</h1><p>Bonne santé et belle réussite, à vous et à vos séances. De la part de GuidPilot.</p>'),
  "ven-01_2000_teaser-2026-mon-annee": teaser2("no1", "Reel", "« Vous m’aviez dit que 2026 [serait mon année.] »", "La réponse, sans vous justifier."),
  # samedi 02 — thérapeutes
  "sam-02_1230_motcle-therapeute": rep("no2", "Sophrologue, Reiki…", "Vous reprenez [cette semaine ?]", "Réservation, paiement, factures, comptes rendus : 14 jours pour essayer, sans carte bancaire.", "Répondez THÉRAPEUTE à cette story 💬", "Je vous envoie la présentation en message privé.", 0, 112, xmas=False),
