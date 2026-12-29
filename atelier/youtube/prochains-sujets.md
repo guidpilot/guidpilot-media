@@ -49,7 +49,7 @@ Sujets :
   - Conseil « bilan et rentrée de janvier » (3 choses à mettre en place avant le 1er janvier), l'offre en fin de vidéo, angle « le cadeau que vous vous faites ».
 - [x] **[guidance · offre de Noël] Tarologue, voyante : préparer votre activité pour janvier** (prévu vendredi 18/12, reporté au 25/12) — traité le 2026-12-25 (`youtube/2026-12-25_tarologue-voyante-preparer-activite-janvier.mp4`, `gen_janvier_guidance.py`, `janvier_guidance_paras.py`, `miniature_janvier_guidance.py`, musique `cocon`), programmé à 18h30
   - Conseil « 3 tiroirs à ranger » (formats avec délai de livraison, agenda avec plages de rédaction, année 2026 rangée) + message de vœux sans vente, l'offre à ~35 % et en fin de vidéo.
-- [ ] **[thérapeutes · offre de Noël] Logiciel pour thérapeute à 99 € l'année : derniers jours** (prévu mardi 22/12, à reprendre le mardi 29/12 en version « dernières heures » avec un texte et un visuel nouveaux)
+- [x] **[thérapeutes · offre de Noël] Logiciel pour thérapeute à 99 € l'année : derniers jours** (prévu mardi 22/12, à reprendre le mardi 29/12 en version « dernières heures » avec un texte et un visuel nouveaux) — traité le 2026-12-29 (`youtube/2026-12-29_logiciel-therapeute-99-euros-derniers-jours.mp4`, `gen_derniers_jours_therapeutes.py`, `derniers_jours_therapeutes_paras.py`, `miniature_derniers_jours_therapeutes.py`, musique `pilote` ; angle « le test des 10 minutes » puis décision Oui / Pas encore / Non), programmé à 18h30
   - Rappel factuel de l'échéance réelle du 31 décembre. Aucune fausse urgence, pas de « places limitées ».
 - [ ] **[guidance · offre de Noël] Logiciel pour tarologue et voyante à 99 € l'année : derniers jours** (prévu vendredi 25/12)
 
