@@ -51,7 +51,11 @@ Sujets :
   - Conseil « 3 tiroirs à ranger » (formats avec délai de livraison, agenda avec plages de rédaction, année 2026 rangée) + message de vœux sans vente, l'offre à ~35 % et en fin de vidéo.
 - [x] **[thérapeutes · offre de Noël] Logiciel pour thérapeute à 99 € l'année : derniers jours** (prévu mardi 22/12, à reprendre le mardi 29/12 en version « dernières heures » avec un texte et un visuel nouveaux) — traité le 2026-12-29 (`youtube/2026-12-29_logiciel-therapeute-99-euros-derniers-jours.mp4`, `gen_derniers_jours_therapeutes.py`, `derniers_jours_therapeutes_paras.py`, `miniature_derniers_jours_therapeutes.py`, musique `pilote` ; angle « le test des 10 minutes » puis décision Oui / Pas encore / Non), programmé à 18h30
   - Rappel factuel de l'échéance réelle du 31 décembre. Aucune fausse urgence, pas de « places limitées ».
-- [ ] **[guidance · offre de Noël] Logiciel pour tarologue et voyante à 99 € l'année : derniers jours** (prévu vendredi 25/12)
+- [x] ~~**[guidance · offre de Noël] Logiciel pour tarologue et voyante à 99 € l'année : derniers jours**~~ (prévu vendredi 25/12) — **abandonné** : le vendredi 25/12 a reçu « préparer votre activité pour janvier » et l'offre s'est terminée le 31/12/2026 ; le programme est clos.
+
+## Après le programme (à partir du 01/01/2027 : plus aucune mention de l'offre ni de prix)
+
+- [x] **[guidance · conseil] Comment rédiger une guidance écrite de tarot ou de voyance : la structure en 5 parties** — traité le 2027-01-01 (`youtube/2027-01-01_rediger-guidance-ecrite-tarot-voyance.mp4`, `gen_guidance_ecrite.py`, `guidance_ecrite_paras.py`, `miniature_guidance_ecrite.py`, musique `aube`), programmé à 18h30
 
 - [x] **Instagram, TikTok, Google Meet et l'annuaire : votre visibilité simplifiée** (demandé le 09/10/2026, pour la vidéo du 10/10) — traité le 2026-10-10 (`youtube/2026-10-10_visibilite-instagram-tiktok-meet.mp4`)
   - Les praticiennes publient sur Instagram et TikTok pour trouver des clientes : montrer que c'est plus simple avec GuidPilot — le lien de leur page praticien GuidPilot dans la bio, les clientes qui viennent des réseaux réservent et paient directement, leurs liens Instagram / TikTok affichés sur leur page.
